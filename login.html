@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Nyaya Saarathi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-background text-on-background min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-border">
+    <div class="max-w-[1200px] mx-auto px-lg h-[72px] flex items-center justify-between gap-md">
+      <a href="index.html" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-xs">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+          <rect width="32" height="32" rx="8" fill="#1E3557"></rect>
+          <path d="M16 7V24M10 11H22M10 11L7.5 17.5C7.5 18.88 8.62 20 10 20C11.38 20 12.5 18.88 12.5 17.5L10 11ZM22 11L19.5 17.5C19.5 18.88 20.62 20 22 20C23.38 20 24.5 18.88 24.5 17.5L22 11ZM12 24H20" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="16" cy="7" r="1.5" fill="#347568"></circle>
+        </svg>
+        <span class="font-headline text-title-lg text-primary tracking-tight" data-design-text-token="title-lg">Nyaya Saarathi</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-lg">
+        <a href="index.html" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">Home</a>
+        <a href="index.html#how-it-works" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">How It Works</a>
+        <a href="index.html#features" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">Features</a>
+        <a href="index.html#about" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">About</a>
+        <a href="login.html" aria-current="page" class="font-label text-label-lg text-primary py-sm px-sm underline underline-offset-4" data-design-text-token="label-lg">Login</a>
+        <a href="customer-register.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm min-h-[44px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Get Started</span>
+        </a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-[44px] h-[44px] rounded text-primary hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Mobile Navigation" hidden class="md:hidden bg-surface border-t border-border px-lg py-md flex flex-col gap-xs">
+      <a href="index.html" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Home</a>
+      <a href="index.html#how-it-works" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">How It Works</a>
+      <a href="index.html#features" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Features</a>
+      <a href="index.html#about" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">About</a>
+      <a href="login.html" aria-current="page" class="font-label text-label-lg text-primary py-sm px-sm rounded bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Login</a>
+      <a href="customer-register.html" class="mt-xs inline-flex items-center justify-center px-lg py-sm min-h-[44px] rounded bg-primary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">Get Started</a>
+    </nav>
+  </header>
+
+  <!-- Centered Common Login Form -->
+  <main class="flex-1 flex items-center justify-center px-lg py-2xl">
+    <div class="w-full max-w-[460px] flex flex-col gap-lg">
+      <section class="bg-surface border border-border rounded-lg p-xl flex flex-col gap-lg" aria-labelledby="login-heading">
+        <div class="flex flex-col gap-xs">
+          <h1 id="login-heading" class="font-headline text-headline-lg text-primary" data-design-text-token="headline-lg">Welcome Back</h1>
+          <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Sign in to continue to your Nyaya Saarathi account.</p>
+        </div>
+
+        <!-- Status / Error / Success Alert Container -->
+        <div id="login-error-banner" role="alert" hidden class="flex items-start gap-sm p-md rounded bg-error-container border border-error/30 text-on-error-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 mt-1" aria-hidden="true">error</span>
+          <span id="login-error-text" class="font-body text-body-sm" data-design-text-token="body-sm">Please check your email and password and try again.</span>
+        </div>
+
+        <div id="login-success-banner" role="status" hidden class="flex items-start gap-sm p-md rounded bg-success-container border border-success/30 text-on-success-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 mt-1" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Signed in successfully. Opening your assigned workspace...</span>
+        </div>
+
+        <form id="login-form" novalidate class="flex flex-col gap-md">
+          <!-- Email Address -->
+          <div class="flex flex-col gap-xs w-full" data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text">
+            <label for="login-email" class="font-label text-label-lg text-text-primary" data-design-text-token="label-lg">Email Address</label>
+            <input id="login-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@example.in" aria-describedby="login-email-error" class="w-full min-h-[44px] px-md py-sm rounded bg-surface border border-border text-body-md text-text-primary placeholder:text-text-secondary focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change ease-state-change">
+            <span id="login-email-error" role="alert" hidden class="font-body text-label-md text-error flex items-center gap-xs" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+              <span>Enter a valid email address.</span>
+            </span>
+          </div>
+
+          <!-- Password -->
+          <div class="flex flex-col gap-xs w-full" data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password">
+            <div class="flex items-center justify-between gap-sm">
+              <label for="login-password" class="font-label text-label-lg text-text-primary" data-design-text-token="label-lg">Password</label>
+              <button type="button" id="forgot-password-btn" class="font-label text-label-md text-primary hover:text-secondary underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="label-md">Forgot password?</button>
+            </div>
+            <div class="relative flex items-center">
+              <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" aria-describedby="login-password-error" class="w-full min-h-[44px] pl-md pr-2xl py-sm rounded bg-surface border border-border text-body-md text-text-primary placeholder:text-text-secondary focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change ease-state-change">
+              <button type="button" id="toggle-login-password" aria-label="Show password" class="absolute right-sm p-xs rounded-sm text-text-secondary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span id="login-password-error" role="alert" hidden class="font-body text-label-md text-error flex items-center gap-xs" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+              <span>Password is required.</span>
+            </span>
+          </div>
+
+          <!-- Remember me -->
+          <label class="inline-flex items-center gap-sm min-h-[44px] cursor-pointer select-none">
+            <input type="checkbox" name="remember" class="w-4 h-4 rounded-sm border-border-strong text-primary focus:ring-primary">
+            <span class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Remember me on this device</span>
+          </label>
+
+          <!-- Sign In Button -->
+          <button type="submit" id="login-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-sm px-lg py-sm min-h-[48px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span id="login-submit-label" class="font-label text-label-lg" data-design-text-token="label-lg">Sign In</span>
+          </button>
+        </form>
+
+        <!-- Role routing notice (no public role selector) -->
+        <div class="flex items-start gap-sm p-md rounded bg-background border border-border">
+          <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">lock</span>
+          <span class="font-body text-label-md text-text-secondary" data-design-text-token="label-md">Your account will open the appropriate workspace based on your assigned role.</span>
+        </div>
+
+        <div class="border-t border-border pt-md flex flex-col gap-xs text-center">
+          <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">
+            New to Nyaya Saarathi?
+            <a href="customer-register.html" class="font-label text-label-lg text-primary hover:text-secondary underline underline-offset-2 ml-xs">Create an Account</a>
+          </p>
+          <p class="font-body text-label-md text-text-secondary" data-design-text-token="label-md">
+            Are you a practicing advocate?
+            <a href="lawyer-register.html" class="font-label text-label-md text-secondary hover:text-primary underline underline-offset-2 ml-xs">Register as Lawyer</a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface border-t border-border py-lg">
+    <div class="max-w-[1200px] mx-auto px-lg flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+      <p class="font-body text-label-md text-text-secondary" data-design-text-token="label-md">
+        Nyaya Saarathi provides legal information and organizational tools, not legal advice.
+      </p>
+      <div class="flex flex-wrap items-center gap-md">
+        <a href="index.html#about" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">About</a>
+        <a href="mailto:support@nyayasaarathi.in" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Contact</a>
+        <a href="index.html#disclaimer" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Legal Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+
+</body></html>

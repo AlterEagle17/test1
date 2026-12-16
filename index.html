@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nyaya Saarathi — Legal Assistance, Made Easier to Navigate</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-background text-on-background min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-border">
+    <div class="max-w-[1200px] mx-auto px-lg h-[72px] flex items-center justify-between gap-md">
+      <!-- Brand -->
+      <a href="index.html" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-xs">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+          <rect width="32" height="32" rx="8" fill="#1E3557"></rect>
+          <path d="M16 7V24M10 11H22M10 11L7.5 17.5C7.5 18.88 8.62 20 10 20C11.38 20 12.5 18.88 12.5 17.5L10 11ZM22 11L19.5 17.5C19.5 18.88 20.62 20 22 20C23.38 20 24.5 18.88 24.5 17.5L22 11ZM12 24H20" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="16" cy="7" r="1.5" fill="#347568"></circle>
+        </svg>
+        <span class="font-headline text-title-lg text-primary tracking-tight" data-design-text-token="title-lg">Nyaya Saarathi</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-lg">
+        <a href="index.html" class="font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">Home</a>
+        <a href="#how-it-works" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">How It Works</a>
+        <a href="#features" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">Features</a>
+        <a href="#about" class="font-label text-label-lg text-text-secondary hover:text-primary transition-colors duration-state-change ease-state-change py-sm" data-design-text-token="label-lg">About</a>
+        <a href="login.html" class="font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change ease-state-change py-sm px-sm" data-design-text-token="label-lg">Login</a>
+        <!-- COMPONENT: button-primary -->
+        <a href="customer-register.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm min-h-[44px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Get Started</span>
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-[44px] h-[44px] rounded text-primary hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-menu" aria-label="Mobile Navigation" hidden class="md:hidden bg-surface border-t border-border px-lg py-md flex flex-col gap-xs">
+      <a href="index.html" class="font-label text-label-lg text-primary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Home</a>
+      <a href="#how-it-works" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">How It Works</a>
+      <a href="#features" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Features</a>
+      <a href="#about" class="font-label text-label-lg text-text-secondary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">About</a>
+      <a href="login.html" class="font-label text-label-lg text-primary py-sm px-sm rounded hover:bg-background min-h-[44px] flex items-center" data-design-text-token="label-lg">Login</a>
+      <a href="customer-register.html" class="mt-xs inline-flex items-center justify-center px-lg py-sm min-h-[44px] rounded bg-primary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">Get Started</a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 1. Hero Section -->
+    <section class="bg-surface border-b border-border py-2xl md:py-section">
+      <div class="max-w-[1200px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-lg">
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-primary text-balance" data-design-text-token="display-lg">
+            Legal Assistance, Made Easier to Navigate.
+          </h1>
+          <p class="font-body text-body-lg text-text-secondary max-w-prose text-pretty" data-design-text-token="body-lg">
+            Connect with verified lawyers, submit legal requests and manage your legal matters through one secure digital platform.
+          </p>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md pt-xs">
+            <a href="customer-register.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm min-h-[48px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Get Started</span>
+            </a>
+            <a href="#how-it-works" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-sm px-lg py-sm min-h-[48px] rounded bg-surface text-primary border border-border-strong hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">How It Works</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle Realistic Case Workspace Preview -->
+        <div class="lg:col-span-6">
+          <div class="bg-background border border-border rounded-lg p-lg flex flex-col gap-md" aria-label="Case Workspace Preview">
+            <div class="flex items-center justify-between gap-sm border-b border-border pb-md">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">folder_open</span>
+                <div>
+                  <p class="font-label text-label-sm text-text-secondary tabular-nums" data-design-text-token="label-sm">Case Reference: NS-2026-0418</p>
+                  <p class="font-headline text-title-md text-primary" data-design-text-token="title-md">Property Title &amp; Mutation Review</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span>Engagement Active</span>
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <div class="bg-surface border border-border rounded p-md flex flex-col gap-xs">
+                <span class="font-label text-label-sm text-text-secondary" data-design-text-token="label-sm">Assigned Advocate</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Adv. Meera Deshmukh</span>
+                <span class="font-body text-body-sm text-secondary flex items-center gap-xs" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+                  <span>Bar Council Verified</span>
+                </span>
+              </div>
+              <div class="bg-surface border border-border rounded p-md flex flex-col gap-xs">
+                <span class="font-label text-label-sm text-text-secondary" data-design-text-token="label-sm">Next Scheduled Activity</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Document Review Call</span>
+                <span class="font-body text-body-sm text-text-secondary tabular-nums" data-design-text-token="body-sm">18 Dec 2026, 11:30 AM</span>
+              </div>
+            </div>
+
+            <div class="bg-surface border border-border rounded p-md flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Evidence Vault Documents</span>
+                <span class="font-label text-label-sm text-text-secondary tabular-nums" data-design-text-token="label-sm">2 uploaded</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm py-xs border-t border-border">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="material-symbols-outlined text-[18px] text-text-secondary shrink-0" aria-hidden="true">description</span>
+                  <span class="font-body text-body-sm text-text-primary truncate" data-design-text-token="body-sm">Registered_Sale_Deed_2019.pdf</span>
+                </div>
+                <span class="font-label text-label-sm text-on-success-container bg-success-container px-sm py-xs rounded-full shrink-0" data-design-text-token="label-sm">Reviewed</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm py-xs border-t border-border">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="material-symbols-outlined text-[18px] text-text-secondary shrink-0" aria-hidden="true">description</span>
+                  <span class="font-body text-body-sm text-text-primary truncate" data-design-text-token="body-sm">Encumbrance_Certificate_EC.pdf</span>
+                </div>
+                <span class="font-label text-label-sm text-on-primary-container bg-primary-container px-sm py-xs rounded-full shrink-0" data-design-text-token="label-sm">Shared</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Introduction Section -->
+    <section id="about" class="py-2xl border-b border-border bg-background">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="max-w-3xl flex flex-col gap-md">
+          <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+            Legal matters deserve clarity.
+          </h2>
+          <p class="font-body text-body-lg text-text-secondary text-pretty" data-design-text-token="body-lg">
+            Understanding legal processes, organizing documents and finding the right professional assistance can be challenging. Nyaya Saarathi brings these activities together in one organized platform.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. User Pathways Section -->
+    <section class="py-2xl md:py-section bg-surface border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-lg flex flex-col gap-xl">
+        <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+          Designed for both sides of legal assistance.
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-xl items-stretch">
+          <!-- Customer Pathway -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-background border border-border rounded-lg p-xl flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-md">
+              <div class="flex items-center gap-sm">
+                <div class="w-[40px] h-[40px] rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+                </div>
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">For Citizens &amp; Clients</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Looking for legal assistance?</h3>
+              <ul class="flex flex-col gap-sm text-body-md text-text-secondary">
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Submit legal requests.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Share relevant documents.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Connect with verified lawyers.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Track case activities.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Communicate through your case workspace.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="customer-register.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm min-h-[44px] w-full sm:w-auto rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Continue as Customer</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Lawyer Pathway -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-background border border-border rounded-lg p-xl flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-md">
+              <div class="flex items-center gap-sm">
+                <div class="w-[40px] h-[40px] rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">gavel</span>
+                </div>
+                <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">For Legal Professionals</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Are you a legal professional?</h3>
+              <ul class="flex flex-col gap-sm text-body-md text-text-secondary">
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Complete lawyer registration.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Submit verification details.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Review shared legal requests.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Manage client engagements.</span>
+                </li>
+                <li class="flex items-start gap-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary mt-1 shrink-0" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Organize case activities.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <a href="lawyer-register.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-lg py-sm min-h-[44px] w-full sm:w-auto rounded bg-secondary text-on-secondary hover:bg-secondary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Register as Lawyer</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How It Works Section -->
+    <section id="how-it-works" class="py-2xl md:py-section bg-background border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-lg flex flex-col gap-xl">
+        <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+          A clear process from request to case management.
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+          <div class="bg-surface border border-border rounded-lg p-lg flex flex-col gap-sm h-full">
+            <span class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">01</span>
+            <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Submit a Request</h3>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">Describe your legal concern through a guided form.</p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-lg p-lg flex flex-col gap-sm h-full">
+            <span class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">02</span>
+            <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Lawyer Review</h3>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">A verified lawyer reviews the request shared with them.</p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-lg p-lg flex flex-col gap-sm h-full">
+            <span class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">03</span>
+            <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Mutual Engagement</h3>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">Both customer and lawyer review and accept the same engagement agreement.</p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-lg p-lg flex flex-col gap-sm h-full">
+            <span class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">04</span>
+            <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Manage Your Case</h3>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">Access documents, tasks, hearings and messages in one workspace.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Features Section -->
+    <section id="features" class="py-2xl md:py-section bg-surface border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-lg flex flex-col gap-xl">
+        <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+          Everything organized in one place.
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+          <div class="border border-border rounded-lg p-lg flex items-start gap-md bg-surface">
+            <div class="w-[40px] h-[40px] rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Legal Requests</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Describe and manage your legal requests.</p>
+            </div>
+          </div>
+
+          <div class="border border-border rounded-lg p-lg flex items-start gap-md bg-surface">
+            <div class="w-[40px] h-[40px] rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Verified Lawyers</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Connect through a lawyer verification process.</p>
+            </div>
+          </div>
+
+          <div class="border border-border rounded-lg p-lg flex items-start gap-md bg-surface">
+            <div class="w-[40px] h-[40px] rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work_outline</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Case Workspace</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Organize documents, tasks, hearings and messages.</p>
+            </div>
+          </div>
+
+          <div class="border border-border rounded-lg p-lg flex items-start gap-md bg-surface">
+            <div class="w-[40px] h-[40px] rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_shared</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Evidence Vault</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Store documents and review supporting evidence.</p>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 border border-border rounded-lg p-lg flex items-start gap-md bg-background">
+            <div class="w-[40px] h-[40px] rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">AI Legal Information Assistant</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Explore legal information from approved sources with citations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. AI Assistant Section -->
+    <section class="py-2xl bg-background border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="bg-surface border border-border rounded-lg p-xl flex flex-col gap-lg">
+          <div class="max-w-3xl flex flex-col gap-md">
+            <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+              Understand legal information more clearly.
+            </h2>
+            <p class="font-body text-body-lg text-text-secondary text-pretty" data-design-text-token="body-lg">
+              Explore legal questions through an AI assistant that retrieves information from approved legal sources and provides source citations.
+            </p>
+          </div>
+
+          <!-- COMPONENT: alert-info -->
+          <div role="alert" data-component-id="alert-info" data-component-type="alert" data-component-variant="info" class="flex items-start gap-sm p-md rounded bg-primary-container border border-border-strong text-on-primary-container max-w-3xl">
+            <span class="material-symbols-outlined text-[20px] shrink-0 mt-1" aria-hidden="true">info</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">AI-generated information is for general understanding and is not legal advice. Important decisions require human review.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ Section -->
+    <section class="py-2xl md:py-section bg-surface border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-lg flex flex-col gap-xl">
+        <h2 class="font-headline text-headline-lg text-primary" data-design-text-token="headline-lg">
+          Frequently Asked Questions
+        </h2>
+
+        <!-- COMPONENT: accordion-group -->
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col divide-y divide-border bg-surface border border-border rounded-lg overflow-hidden max-w-4xl">
+          <details class="group" open>
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">What is Nyaya Saarathi?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Nyaya Saarathi is a digital legal-assistance platform that helps people explain their legal concerns in simple terms, organize case documents, and connect with verified lawyers in India.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">Who can register on the platform?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Individuals seeking legal assistance can register as Customers, and practicing advocates enrolled with a State Bar Council can register as Lawyers.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">How can I submit a legal request?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">After creating a customer account, you can use a guided intake form to describe your situation in everyday language and attach relevant documents before sharing it with a lawyer.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">How are lawyers verified?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Lawyers submit their Bar Council Enrollment Number and State Bar Council during registration. An administrator reviews and approves these details before the lawyer can access client request workflows.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">How does the engagement process work?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Once a verified lawyer reviews your request, both you and the lawyer review and accept the same engagement agreement before opening the shared case workspace.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">Can I upload and manage legal documents?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Yes. The Evidence Vault lets you store, organize, and share supporting documents securely within your case workspace.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">What does the AI assistant do?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">The AI Legal Information Assistant helps you understand general legal concepts and procedures by retrieving information from approved legal sources along with citations.</p>
+            </div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between gap-md px-lg py-md min-h-[52px] cursor-pointer list-none hover:bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+              <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">Does the AI assistant replace a lawyer?</span>
+              <span class="material-symbols-outlined text-[20px] text-text-secondary group-open:rotate-180 transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-lg pb-lg pt-xs">
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">No. AI-generated information is for general understanding only and is not legal advice. Decisions affecting your rights or legal matters always require human review by a qualified lawyer.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Final CTA Section -->
+    <section class="py-2xl md:py-section bg-background">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="bg-surface border border-border rounded-lg p-xl md:p-2xl flex flex-col gap-lg">
+          <div class="max-w-2xl flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+              Take the next step in managing your legal matters.
+            </h2>
+            <p class="font-body text-body-lg text-text-secondary text-pretty" data-design-text-token="body-lg">
+              Create an account to organize your legal requests and connect with legal professionals.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md">
+            <a href="customer-register.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm min-h-[48px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Create Customer Account</span>
+            </a>
+            <a href="lawyer-register.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-lg py-sm min-h-[48px] rounded bg-secondary text-on-secondary hover:bg-secondary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Register as Lawyer</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface border-t border-border py-xl">
+    <div class="max-w-[1200px] mx-auto px-lg flex flex-col gap-lg">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="font-headline text-title-md text-primary" data-design-text-token="title-md">Nyaya Saarathi</span>
+        </div>
+        <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-lg">
+          <a href="#about" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">About Nyaya Saarathi</a>
+          <a href="mailto:support@nyayasaarathi.in" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Contact</a>
+          <a href="#privacy" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Privacy Policy</a>
+          <a href="#terms" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Terms and Conditions</a>
+          <a href="#disclaimer" class="font-body text-body-sm text-text-secondary hover:text-primary" data-design-text-token="body-sm">Legal Disclaimer</a>
+        </nav>
+      </div>
+      <div id="disclaimer" class="border-t border-border pt-md">
+        <p class="font-body text-label-md text-text-secondary" data-design-text-token="label-md">
+          Nyaya Saarathi provides legal information and organizational tools, not legal advice. AI-generated suggestions require appropriate human review.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+
+</body></html>
